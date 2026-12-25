@@ -117,6 +117,18 @@
                                        },
                         "versions":  [
                                          {
+                                             "version":  "0.1.1",
+                                             "publishTimestamp":  1798168560,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/jolin1314joker/dsh-re-skills",
+                                                            "commit":  "37b78c54c18a41a97751615ce35a3bbf5d17e55f"
+                                                        },
+                                             "engines":  {
+                                                             "dsh":  "\u003e=0.2.2-rc.1"
+                                                         }
+                                         },
+                                         {
                                              "version":  "0.1.0",
                                              "publishTimestamp":  1798168263,
                                              "source":  {
