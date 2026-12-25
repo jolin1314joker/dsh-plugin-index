@@ -13,7 +13,7 @@ https://jolin1314joker.github.io/dsh-plugin-index/index.json
 | 插件名 | 显示名称 | 当前版本 | 简介 | GitHub 仓库 |
 | :--- | :--- | :--- | :--- | :--- |
 | `dsh-niubash` | DSH Niubash（极速原生 Bash） | `0.3.2` | 开箱即用的 Windows 原生 Bash 插件：随包内置 Niubash v1.5.8、`rg`、`fd`、`jq`，保留 Git Bash 备选，统一 POSIX 路径方言。 | https://github.com/jolin1314joker/dsh-niubash |
-| `dsh-re-skills` | DSH Reverse Skills（逆向技能与知识库） | `0.1.2` | IG5 协同前置逆向分诊技能（`re-triage`）、双层实战速查卡与 29 份案例库，随包内置 Detect It Easy、wx-dbg/wx-unicorn、EfiGuard/调试器插件与 Frida 脚本，零侵入 IG5。 | https://github.com/jolin1314joker/dsh-re-skills |
+| `dsh-re-skills` | DSH Reverse Skills（逆向技能与知识库） | `0.1.3` | IG5 协同前置逆向分诊技能（`re-triage`）、双层实战速查卡与 29 份案例库，随包内置 Detect It Easy、wx-dbg/wx-unicorn、EfiGuard/调试器插件与 Frida 脚本，零侵入 IG5。 | https://github.com/jolin1314joker/dsh-re-skills |
 
 ## 在 DeepSeek Harness 中一键安装
 
